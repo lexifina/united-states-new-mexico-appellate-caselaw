@@ -1,6 +1,6 @@
 # US case law: The intermediate appellate courts of New Mexico
 
-Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the intermediate appellate courts of New Mexico, United States, which global-law reads at `united-states/new-mexico-appellate/caselaw/`.
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the intermediate appellate courts of New Mexico, United States, which global-law reads at `united-states/new-mexico/appellate/caselaw/`.
 
 Every published opinion of the intermediate appellate courts of New Mexico in the Caselaw Access Project, as a git history: one file per decision, one commit
 per decision, dated the day it was decided. 6,932 decisions from 1966-11-21 to the end of the source (N.M., N.M. App., P.3d).
